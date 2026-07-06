@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Marks Manager</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Student Marks Manager</h1>
+    </header>
+    <main>
+        <!-- form for adding students and their marks -->
+        <form>
+            <input id="studentName" type="text" placeholder="Enter student name">
+            <input id="studentMark" type="number" placeholder="Enter student mark" min="0" max="100">
+            <button type="button" id="addStudent">Add Student</button>
+        </form>
+
+        <!-- table for displaying students and their marks -->
+        <table id="studentsTable" border="1">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Mark</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="studentsList">
+                <!-- Student rows will be added here -->
+            </tbody>
+        </table>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
